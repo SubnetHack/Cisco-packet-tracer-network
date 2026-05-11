@@ -11,8 +11,7 @@ This project documents my hands-on experience building and configuring a simulat
 | Tool | Purpose |
 |------|---------|
 | Cisco Packet Tracer | Network simulation environment |
-| Cisco Catalyst 3650 / C9200 CX Switch | Layer 2 switching |
-| Windows 11 (simulated endpoints) | End-user devices |
+| Cisco Catalyst 3650 / C9200 CX Switch (Simulated) | Layer 2 switching |
 | TCP/IP | Network communication protocol |
 
  Network Topology
