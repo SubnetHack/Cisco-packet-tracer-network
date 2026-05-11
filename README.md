@@ -34,7 +34,6 @@ This project documents my hands-on experience building and configuring a simulat
 ### 1. Physical & Logical Topology Design
 
 - Added a **Cisco Catalyst switch** to the Packet Tracer workspace and powered it on via the physical view
-- Connected two laptops to the switch using **copper straight-through (Ethernet) cables** on GigabitEthernet interfaces
 - Labelled interfaces manually in the logical workspace for clarity
 
 ### 2. Static IP Address Configuration
@@ -45,11 +44,6 @@ Manually assigned IPv4 addresses to both endpoints (no DHCP server present):
 |--------|------------|-------------|-----------------|------------|
 | Laptop1 | `192.168.1.1` | `255.255.255.0` | `192.168.1.254` | `8.8.8.8` |
 | Laptop2 | `192.168.1.2` | `255.255.255.0` | `192.168.1.254` | `8.8.8.8` |
-
-Configuration was also replicated on physical Windows machines via:
-
-- **Settings > Network & Internet > Ethernet > Properties**
-- **Control Panel > Network & Sharing Centre > Change Adapter Settings > TCP/IPv4**
 
 ### 3. MAC Address Management
 
