@@ -21,7 +21,7 @@ This project documents my hands-on experience building and configuring a simulat
   Laptop1 (192.168.1.1)             Laptop2 (192.168.1.2)
   MAC: 0001.1111.1111               MAC: 0002.2222.2222
         |                                   |
-        | Fa0 → Gi1/0/1         Fa0 → Gi1/0/2
+         Fa0 → Gi1/0/1         Fa0 → Gi1/0/2
         |                                   |
         +----------[ Switch1 ]--------------+
                   Cisco C9200 CX
